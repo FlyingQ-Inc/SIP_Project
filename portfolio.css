@@ -16,7 +16,7 @@
 .app-card h3{font-size:clamp(1.75rem,3.5vw,2.45rem);letter-spacing:-.035em;margin:.1rem 0}
 .app-card p:not(.eyebrow){color:var(--muted);margin-bottom:1.25rem}
 .portfolio-button{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;padding:.48rem .85rem;border-radius:8px;background:var(--app-accent,var(--accent));color:#091420;font-size:.94rem;font-weight:800}
-.app-card .portfolio-button{margin-top:auto}
+.app-card .portfolio-actions{margin-top:auto}
 .portfolio-button:hover{background:#f1f9ff;color:#091420}
 .portfolio-secondary{border-top:1px solid var(--line);border-radius:0;padding-top:1.2rem}
 .portfolio-secondary h3{margin:.25rem 0 .5rem}
