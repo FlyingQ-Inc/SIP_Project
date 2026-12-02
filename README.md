@@ -30,7 +30,7 @@ This repository publishes my SIP documentation alongside my UAT Boards portfolio
 
 **SIP409 Showcase:** The separate five-minute faculty presentation is published on [YouTube](https://youtu.be/rCdH1X6FsqE) and embedded directly on the [SIP webpage](https://flyingq-inc.github.io/SIP_Project/sip.html#sip-showcase). The longer prototype technical walkthrough is supporting evidence and remains available separately.
 
-All website links now use **the current browser tab**, including the academic evidence links and externally hosted resources. The browser's Back button returns to the portfolio.
+SiteTrac and Skythread launch in new browser tabs so the portfolio stays open. Project information, academic evidence, and other navigation still open in the current tab.
 
 ## Showcase media
 
