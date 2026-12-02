@@ -1,0 +1,26 @@
+.portfolio-home main{margin-top:clamp(1.6rem,4vw,3.2rem)}
+.portfolio-intro{padding:clamp(1.4rem,4vw,3rem);background:linear-gradient(125deg,#173148,#0e1e30)}
+.portfolio-intro .eyebrow,.app-card .eyebrow{margin:0 0 .65rem}
+.portfolio-intro h2{max-width:20ch;font-size:clamp(2.2rem,5vw,4.25rem);line-height:1.07;letter-spacing:-.045em;margin:.4rem 0 .75rem;text-wrap:balance}
+.portfolio-intro .lead{margin-bottom:0}
+.portfolio-home .portfolio-intro{padding:clamp(1.2rem,3vw,2.2rem)}
+.portfolio-home .portfolio-intro h2{font-size:clamp(2rem,4.4vw,3.6rem)}
+.portfolio-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.1rem;margin-top:1.2rem}
+.portfolio-featured,.portfolio-secondary{background:none;border:0;box-shadow:none;padding:0}
+.portfolio-featured{margin:1.8rem 0 2.4rem}
+.portfolio-featured h2,.portfolio-secondary h2{font-size:1.45rem;margin:0 0 .85rem}
+.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.app-card{--app-accent:#8be5ca;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(1.25rem,3vw,2rem);border:1px solid var(--line);border-top:3px solid var(--app-accent);border-radius:14px;background:linear-gradient(145deg,#173737,#112332)}
+.app-card-skythread{--app-accent:#b8c5ff;background:linear-gradient(145deg,#25304d,#142437)}
+.app-card .eyebrow{color:var(--app-accent);letter-spacing:.11em}
+.app-card h3{font-size:clamp(1.75rem,3.5vw,2.45rem);letter-spacing:-.035em;margin:.1rem 0}
+.app-card p:not(.eyebrow){color:var(--muted);margin-bottom:1.25rem}
+.portfolio-button{display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;padding:.48rem .85rem;border-radius:8px;background:var(--app-accent,var(--accent));color:#091420;font-size:.94rem;font-weight:800}
+.app-card .portfolio-button{margin-top:auto}
+.portfolio-button:hover{background:#f1f9ff;color:#091420}
+.portfolio-secondary{border-top:1px solid var(--line);border-radius:0;padding-top:1.2rem}
+.portfolio-secondary h3{margin:.25rem 0 .5rem}
+.portfolio-secondary p{color:var(--muted);margin:0 0 .35rem}
+.portfolio-secondary a{font-weight:650}
+@media(max-width:650px){.portfolio-grid{grid-template-columns:1fr}.portfolio-intro h2{text-wrap:initial}.portfolio-secondary .portfolio-grid{gap:1.15rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile{transition:none}}

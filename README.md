@@ -1,6 +1,11 @@
-# Intelligent Tower Mounted Distribution Node
+# Caleb Quisenberry's Technical Portfolio
 
-**Student Innovation Project (SIP) and technical portfolio**  
+The homepage features [SiteTrac](https://flyingq-inc.github.io/SIP_Project/sitetrac.html) and [Skythread](https://flyingq-inc.github.io/SIP_Project/skythread.html). [Field Work](https://flyingq-inc.github.io/SIP_Project/projects.html) covers telecom projects, and the [Academic Portfolio](https://flyingq-inc.github.io/SIP_Project/academic.html) brings together the UAT Boards, SIP, and references. Existing academic and game URLs are unchanged.
+
+## Intelligent Tower Mounted Distribution Node
+
+**Student Innovation Project (SIP)**
+
 **Author:** Caleb Quisenberry  
 **University:** University of Advancing Technology (UAT)  
 **Programs:** Network Engineering and Cybersecurity  
