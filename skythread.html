@@ -3,104 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Skythread | Playable Tactical Strategy</title>
-  <meta name="description" content="Play Skythread directly in your browser — a real-time grid logistics and fog-of-war tactical strategy game built in Godot 4.">
-  <link rel="stylesheet" href="style.css?v=20261028-2">
-  <script defer src="site.js"></script>
-  <style>
-    .game-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.1rem 0 1.25rem}
-    .game-btn{display:inline-flex;align-items:center;gap:.45rem;padding:.65rem 1.15rem;border-radius:8px;font-weight:700;font-size:.95rem;text-decoration:none;cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-family:inherit}
-    .game-btn:hover{border-color:var(--accent);color:#fff}
-    .game-btn.primary{background:#1b474d;border-color:#73e4c0;color:#73e4c0}
-    .game-btn.primary:hover{background:#235a62;color:#e8eff1}
-    .game-stage{position:relative;width:100%;aspect-ratio:16/9;min-height:460px;background:#07171b;border:1px solid #2a5159;border-radius:12px;overflow:hidden;box-shadow:0 16px 40px #0006}
-    .game-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;background:#07171b}
-    .key-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem;margin-top:1rem}
-    .key-card{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:1.15rem 1.25rem}
-    .key-card h3{margin:0 0 .6rem;color:#73e4c0;font-size:1.05rem}
-    .key-card ul{margin:0;padding-left:1.2rem;color:var(--muted)}
-    .key-card li{margin:.35rem 0}
-    kbd{display:inline-block;padding:.08rem .42rem;font-size:.82rem;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#73e4c0;background:#07171b;border:1px solid #2a5159;border-radius:4px}
-    @media(max-width:720px){.game-stage{aspect-ratio:9/15;min-height:540px}}
-  </style>
+  <title>Ghost Route</title>
+  <link rel="canonical" href="https://flyingq-inc.github.io/SIP_Project/ghost-route.html">
+  <meta http-equiv="refresh" content="0; url=ghost-route.html">
 </head>
 <body>
-  <header>
-    <h1>Caleb Quisenberry | Technical Portfolio</h1>
-    <nav><a href="index.html">Home</a></nav>
-  </header>
-
-  <main>
-    <section>
-      <span class="eyebrow">Real-Time Tactical Strategy · Godot 4 WebAssembly</span>
-      <h2>Skythread</h2>
-      <p class="lead">Route free data links across the digital void to claim compute nodes for bandwidth, defend your supply network, and disable the enemy security core. Built in Godot 4 with procedural cyberdeck art, synthesized combat audio, and full desktop and mobile touch support.</p>
-
-      <p>In <strong>Ghost Route</strong>, a storm cuts the district off and an AI data center gets priority on the last surviving link. Read the in-game <strong>Dispatch Log</strong> for the story, then choose <strong>Start mission</strong> in the separate <strong>Mission Setup</strong> panel.</p>
-
-      <div class="game-actions">
-        <a class="game-btn primary" href="skythread/index.html" target="_blank" rel="noopener" aria-label="Open Fullscreen (opens in a new tab)">Open Fullscreen (Best on Phone) ↗</a>
-        <button class="game-btn" type="button" id="fs-btn">Expand Embedded Frame</button>
-      </div>
-
-      <div class="game-stage" id="game-stage">
-        <iframe id="game-frame" src="skythread/index.html" title="Skythread playable web build" allow="autoplay; fullscreen" allowfullscreen></iframe>
-      </div>
-      <p class="evidence-note" style="margin-top:.75rem">Tip for phones: tap <strong>Open Fullscreen</strong> above, then use <em>Share / Menu → Add to Home Screen</em> to play edge-to-edge like a native app.</p>
-    </section>
-
-    <section>
-      <h2>Controls &amp; Gameplay</h2>
-      <div class="key-grid">
-        <div class="key-card">
-          <h3>Objective</h3>
-          <ul>
-            <li>Place free <strong>data links</strong> connected to your powered network. Fresh links start fragile and mature into solid links over 8s.</li>
-            <li>Link to neutral <strong>compute nodes</strong> to increase passive bandwidth (<kbd>BW</kbd>) income.</li>
-            <li>Deploy <strong>Arc Firewalls</strong> (65 BW, all-around defense) and <strong>Sun Exploits</strong> (80 BW, long cardinal lane siege) to breach the enemy security core.</li>
-          </ul>
-        </div>
-        <div class="key-card">
-          <h3>Desktop Hotkeys</h3>
-          <ul>
-            <li><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> Select data link piece · <kbd>R</kbd> Rotate</li>
-            <li><kbd>A</kbd> Arc Firewall · <kbd>L</kbd> Sun Exploit</li>
-            <li><kbd>Tab</kbd> Overview · <kbd>Home</kbd> Access Core · <kbd>P</kbd> / Right-drag Pan</li>
-            <li><kbd>+</kbd> / <kbd>-</kbd> or Mouse Wheel Zoom</li>
-            <li><kbd>Space</kbd> / <kbd>Esc</kbd> Pause · <kbd>F10</kbd> Audio settings</li>
-          </ul>
-        </div>
-        <div class="key-card">
-          <h3>Mobile &amp; Touch</h3>
-          <ul>
-            <li>Touch and drag on the board to preview with a lifted finger anchor; release to deploy.</li>
-            <li>Pinch with two fingers to zoom or pan (automatically cancels pending placement).</li>
-            <li>Tap the minimap or <strong>View</strong> to jump across fronts; audio controls live at the top bar.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p><a href="https://www.linkedin.com/in/caleb-quisenberry-611b11b3">LinkedIn</a></p>
-    <p><a href="https://github.com/FlyingQ-Inc/SIP_Project">GitHub repository</a></p>
-  </footer>
-
-  <script>
-    const fsBtn = document.getElementById('fs-btn');
-    const stage = document.getElementById('game-stage');
-    if (fsBtn && stage) {
-      fsBtn.addEventListener('click', () => {
-        if (document.fullscreenElement) {
-          document.exitFullscreen();
-        } else if (stage.requestFullscreen) {
-          stage.requestFullscreen();
-        } else {
-          window.location.href = 'skythread/index.html';
-        }
-      });
-    }
-  </script>
+  <p>Skythread is now <a href="ghost-route.html">Ghost Route</a>.</p>
 </body>
 </html>

@@ -1,10 +1,10 @@
 # Caleb Quisenberry's Technical Portfolio
 
-The homepage features [SiteTrac](https://flyingq-inc.github.io/SIP_Project/sitetrac.html) and [Skythread](https://flyingq-inc.github.io/SIP_Project/skythread.html). [Field Work](https://flyingq-inc.github.io/SIP_Project/projects.html) covers telecom projects, and the [Academic Portfolio](https://flyingq-inc.github.io/SIP_Project/academic.html) brings together the UAT Boards, SIP, and references. Existing academic and game URLs are unchanged.
+The homepage features [SiteTrac](https://flyingq-inc.github.io/SIP_Project/sitetrac.html) and [Ghost Route](https://flyingq-inc.github.io/SIP_Project/ghost-route.html). [Field Work](https://flyingq-inc.github.io/SIP_Project/projects.html) covers telecom projects, and the [Academic Portfolio](https://flyingq-inc.github.io/SIP_Project/academic.html) brings together the UAT Boards, SIP, and references. Existing academic and game URLs are unchanged.
 
-## Skythread web build
+## Ghost Route web build
 
-The Godot 4.7.2 Web release in `skythread/` matches the Ghost Route briefing from the Skythread main branch at `1ea811e`. The Dispatch Log scrolls independently of Mission Setup and the Start mission button. Only runtime export files are published here.
+Ghost Route, formerly Skythread, is a strategy game in active development. The Last Uplink is its first playable mission and the chapter used for the class project. The Godot 4.7.2 web release stays in `skythread/` so existing play links and installed browser apps keep working. Only runtime export files are published here.
 
 ## Intelligent Tower Mounted Distribution Node
 
@@ -34,7 +34,7 @@ This repository publishes my SIP documentation alongside my UAT Boards portfolio
 
 **SIP409 Showcase:** The separate five-minute faculty presentation is published on [YouTube](https://youtu.be/rCdH1X6FsqE) and embedded directly on the [SIP webpage](https://flyingq-inc.github.io/SIP_Project/sip.html#sip-showcase). The longer prototype technical walkthrough is supporting evidence and remains available separately.
 
-SiteTrac and Skythread launch in new browser tabs so the portfolio stays open. Project information, academic evidence, and other navigation still open in the current tab.
+SiteTrac and Ghost Route launch in new browser tabs so the portfolio stays open. Project information, academic evidence, and other navigation still open in the current tab.
 
 ## Showcase media
 
